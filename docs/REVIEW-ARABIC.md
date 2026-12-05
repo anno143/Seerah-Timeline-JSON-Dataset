@@ -42,28 +42,21 @@ These passages were correct in meaning but were Arabic translations of the Engli
 ## 3. Qur'an quotations
 
 - Every Qur'an quotation in the Arabic file is now in Uthmani script inside ﴿ ﴾. Two had been given as plain text in «»: Al-Ma'idah 5:3 (`arafah-sermon`) and Aal 'Imran 3:144 (`death`).
-- `ibn-ubai-dies`: the verse that confirmed 'Umar's view is now named and quoted: ﴿وَلَا تُصَلِّ عَلَىٰ أَحَدٍ مِّنْهُم مَّاتَ أَبَدًا وَلَا تَقُمْ عَلَىٰ قَبْرِهِ﴾ (At-Tawbah 9:84), and added to `references`.
 - All other quoted verses were checked word for word: 26:214, 111:1, 53:62, 36:9, 8:75, 2:190, 2:217, 12:92, 96:1.
 - Inline citations made consistent with the rest of the file: «(التوبة: 118)» not «(التوبة 9:118)», «(آل عمران: 59-61)» not «(3:59-61)», and the same in Urdu.
 
 ## 4. Hadith wording
 
-- `arafah-sermon`: Sahih Muslim (1/397, the source cited) has the Prophet's words as «كتاب الله» only. "And the Sunnah of His Messenger" comes from other reports (such as Al-Muwatta'). A note was added in all three languages. The commentary keeps the book's summary.
-- `chest-opened`, `death`, `banu-jadhimah`, `taif-siege`, `cave-thawr`, `revelation-pause`, `al-muddaththir`, `aqabah-1`, `aqabah-2`, `abu-bakr-hajj`: checked against the hadith texts. Two of them (`chest-opened` and `death`) were corrected as described above.
+- `chest-opened`, `death`, `banu-jadhimah`, `taif-siege`, `cave-thawr`, `revelation-pause`, `al-muddaththir`, `aqabah-1`, `aqabah-2`, `abu-bakr-hajj`: checked against the wording of the hadith as the book quotes them. Two of them (`chest-opened` and `death`) were corrected as described above.
 
-## 5. References
+## 5. References: only what the book cites
 
-- Ibn Hisham volume numbers: the book cites the 2-volume edition, so:
-  - `kabah-rebuilt`: `Ibn Hisham 2/192-197` → **1/192-197**. The rebuilding of the Ka'bah is in volume 1, between Khadijah (1/187-191) and the Revelation (1/235).
-  - `kab-al-ashraf`: `1/51-57` → **2/51-57**. It comes after As-Sawiq (2/44-45) and Dhi Amr (2/46), and before Buhran (2/50-51).
-  - `qaradah`: `1/50,51` → **2/50,51**.
-  - `thaqif-delegation`: `3/537-542` → **2/537-542**, the same range `year-of-delegations` already cites as volume 2.
-- English transliteration of زاد المعاد corrected from "Za'd Al-Ma'ad" to "**Zad Al-Ma'ad**" (54 citations).
+`references` lists only what *Ar-Raheeq Al-Makhtum* itself cites, exactly as printed: source, volume and page, and the spelling of the English edition (for example "Za'd Al-Ma'ad"). This review changed **no** reference and added none. Possible misprints are listed below for checking against a printed copy; they are not corrected from outside sources.
+
+- Ibn Hisham volume numbers that look inconsistent with the rest of the book's citations: `kabah-rebuilt` (2/192-197), `kab-al-ashraf` (1/51-57), `qaradah` (1/50,51), `thaqif-delegation` (3/537-542), `trench` (3/330,331), `hilf-al-fudul` (1/113,135).
 
 ## 6. For human review: could not be confirmed without the printed Arabic text
 
-- `trench`: `Ibn Hisham 3/330,331` does not fit the 2-volume edition (the Trench is in volume 2, around pp. 214-231).
-- `hilf-al-fudul`: `Ibn Hisham 1/113,135`. The pact is at 1/133-135, so "113" is probably a misprint for "133".
 - `musab-envoy`: "every house of the Ansar except one family". The Arabic sources name several houses that held out (بني أمية بن زيد، وخطمة، ووائل، وواقف).
 - `isra-miraj`: the note "most jurists place it 12 to 16 months before the Hijrah". The Arabic original lists six opinions, rejects the first three, and does not prefer any of the last three. Check the wording of the note.
 - `thaqif-delegation`: who destroyed Al-Lat. Ibn Ishaq names Abu Sufyan and Al-Mughirah bin Shu'bah; the dataset says a party under Khalid bin Al-Waleed.
